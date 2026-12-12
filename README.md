@@ -188,7 +188,7 @@ Checks and thresholds:
 - **Budget cap (`True`):** Exceeding `DAILY_TOKEN_CAP_PER_USER` raises `BudgetExceeded` (`429`).
 - **Online LLM-as-judge (`>= 3.8`):** Average 1–5 rubric score on a 15-case subset when a live key is active.
 
-Measured results from `evals/reports/latest.md` (offline run):
+Measured results from `evals/reports/latest.md`:
 
 | Check | Threshold | Measured Value | Status |
 | --- | --- | --- | --- |
@@ -200,7 +200,7 @@ Measured results from `evals/reports/latest.md` (offline run):
 | Resilience (2x 429) | True | True | PASS |
 | Idempotency (1 ticket) | True | True | PASS |
 | Budget cap (429) | True | True | PASS |
-| Online LLM-as-judge | >= 3.8 | not measured yet | Skipped (offline run) |
+| Online LLM-as-judge | >= 3.8 | 4.6 | PASS |
 
 ## Tests
 
@@ -253,7 +253,6 @@ Claude Desktop configuration snippet (from `mcp_server/README_MCP.md`):
 ## Limitations and Future Work
 
 - **UI targets in `Makefile` and `docker-compose.yml`:** The original Streamlit `ui/` folder was replaced by the React app in `frontend/`, so `make ui` and the `ui` service in `docker-compose.yml` still reference `ui/streamlit_app.py` and need updating if you run the UI via Make or Docker.
-- **Online LLM-as-judge not measured yet:** `evals/reports/latest.md` only reflects the offline `FakeLLMClient` run (`Online LLM-as-judge` was not measured yet).
 - **MCP parity:** `list_my_orders` is registered in `app/tools/executor.py` for `/chat` but is not yet exposed as a tool in `mcp_server/server.py`.
 - **Keyword-based scope check:** `app/guardrails/scope.py` relies on a fixed keyword tuple rather than an intent classifier.
 - **Single-node storage:** SQLite and local FAISS files are not suited for multi-instance production traffic; see `docs/SCALING.md` for future scaling ideas (not implemented).
