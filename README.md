@@ -10,8 +10,6 @@ A beginner-readable customer support agent built with FastAPI, SQLite, Redis, FA
 
 ![LangSmith trace](docs/langsmith-trace.png)
 
-![Eval report](docs/eval-report.png)
-
 Live demo: coming soon
 
 ## The Problem This Solves
