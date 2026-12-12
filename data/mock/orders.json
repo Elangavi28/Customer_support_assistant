@@ -1,0 +1,17 @@
+[
+  {"order_id": "ORD-1001", "user_external_id": "user_1", "status": "shipped", "item": "Wireless Noise-Canceling Headphones", "eta_date": "2026-12-15"},
+  {"order_id": "ORD-1002", "user_external_id": "user_1", "status": "delivered", "item": "USB-C Fast Charger 65W", "eta_date": "2026-12-08"},
+  {"order_id": "ORD-1003", "user_external_id": "user_1", "status": "processing", "item": "Mechanical Keyboard TKL", "eta_date": "2026-12-18"},
+  {"order_id": "ORD-1004", "user_external_id": "user_2", "status": "shipped", "item": "4K Webcam Pro", "eta_date": "2026-12-14"},
+  {"order_id": "ORD-1005", "user_external_id": "user_2", "status": "cancelled", "item": "Laptop Stand Aluminum", "eta_date": "N/A"},
+  {"order_id": "ORD-1006", "user_external_id": "user_2", "status": "delivered", "item": "Ergonomic Mouse", "eta_date": "2026-12-05"},
+  {"order_id": "ORD-1007", "user_external_id": "user_3", "status": "in_transit", "item": "27-inch IPS Monitor", "eta_date": "2026-12-16"},
+  {"order_id": "ORD-1008", "user_external_id": "user_3", "status": "processing", "item": "DisplayPort 1.4 Cable", "eta_date": "2026-12-19"},
+  {"order_id": "ORD-1009", "user_external_id": "user_4", "status": "delivered", "item": "Smart Desk Lamp", "eta_date": "2026-12-01"},
+  {"order_id": "ORD-1010", "user_external_id": "user_4", "status": "shipped", "item": "Bluetooth Speaker Mini", "eta_date": "2026-12-14"},
+  {"order_id": "ORD-1011", "user_external_id": "user_5", "status": "returned", "item": "Portable SSD 1TB", "eta_date": "N/A"},
+  {"order_id": "ORD-1012", "user_external_id": "user_5", "status": "processing", "item": "USB-C Hub 8-in-1", "eta_date": "2026-12-20"},
+  {"order_id": "ORD-1013", "user_external_id": "user_1", "status": "delayed", "item": "Standing Desk Mat", "eta_date": "2026-12-22"},
+  {"order_id": "ORD-1014", "user_external_id": "user_2", "status": "in_transit", "item": "Noise Isolating Earbuds", "eta_date": "2026-12-15"},
+  {"order_id": "ORD-1015", "user_external_id": "user_3", "status": "delivered", "item": "Webcam Privacy Cover Pack", "eta_date": "2026-12-03"}
+]
